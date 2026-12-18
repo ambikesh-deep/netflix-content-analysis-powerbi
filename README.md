@@ -1,66 +1,108 @@
 # Netflix Content Catalogue Analysis | Power BI
 
+An end-to-end Power BI portfolio project analysing Netflix's movie and TV show catalogue using Power Query, data modelling, DAX, and interactive dashboard visualisations.
+
 ## Project Overview
 
-An interactive Power BI project exploring Netflix's movie and television catalogue. The project analyzes content composition, geographic distribution, genre popularity, runtime patterns, and data quality.
+This project explores Netflix's content catalogue to understand its composition, geographical distribution, genre preferences, content additions over time, and data quality.
 
-## Tools & Technologies
+The analysis is built using the Netflix Movies and TV Shows dataset, containing **8,807 titles**.
 
-- Microsoft Power BI Desktop
-- Power Query (M)
-- DAX
-- Data modelling and data visualization
-
-## Dataset
-
-Netflix Movies and TV Shows dataset, containing 8,807 records and 12 original columns.
-
-## Report Pages
+## Dashboard Preview
 
 ### 1. Executive Overview
-- Total titles, movies and TV shows
-- Movie vs TV show composition
+
+![Executive Overview](screenshots/01-executive-overview.jpg)
+
+Highlights:
+- 8,807 total titles
+- 6,131 movies (69.62%)
+- 2,676 TV shows (30.38%)
 - Content rating distribution
 - Netflix content additions over time
 
 ### 2. Geographic & Genre Analysis
+
+![Geographic Analysis](screenshots/02-geographic-analysis.jpg)
+
+Highlights:
 - Top 10 content-producing countries
 - Top 10 Netflix genres
+- Geographic distribution of catalogue titles
 
 ### 3. Content Analysis
-- Average movie runtime
-- Average TV show seasons
-- Movie runtime distribution
-- TV show distribution by seasons
-- Content type and release decade slicers
 
-### 4. Data Quality & Validation
-- Invalid content-age records
-- Unknown content-age records
-- Titles with negative content age
-- Content age distribution
+![Content Analysis](screenshots/03-content-analysis.jpg)
 
-## Key Findings
-
-- Total catalogue: 8,807 titles
-- Movies: 6,131 (69.62%)
-- TV shows: 2,676 (30.38%)
+Highlights:
 - Average movie runtime: 99.6 minutes
 - Average TV show length: 1.8 seasons
-- United States is the largest content-producing country in the dataset.
-- International Movies is the most frequent genre/category.
+- Movie runtime distribution
+- TV show distribution by seasons
+- Interactive content type and release decade filters
 
-## Data Preparation
+### 4. Data Quality & Validation
 
-Power Query was used to clean and transform the source data, handle missing values, correct malformed rating entries, derive date and duration attributes, and create bridge tables for multi-valued country, director and genre fields.
+![Data Quality Check](screenshots/04-data-quality-check.jpg)
 
-DAX measures were used to calculate catalogue KPIs and analytical metrics.
+Highlights:
+- Content age validation
+- Identification of invalid and negative content ages
+- Identification of unknown content ages
+- Valid content age distribution
+
+## Tools & Technologies
+
+- **Power BI Desktop** – Dashboard development and visualisation
+- **Power Query (M)** – Data cleaning, transformation, and preparation
+- **DAX** – Measures, calculated columns, and analytical calculations
+- **Data Modelling** – Bridge tables for country, genre, and director analysis
+- **Microsoft Excel / CSV** – Source data handling
+
+## Data Preparation & Modelling
+
+Key preparation steps included:
+
+- Correct CSV parsing and column type assignment.
+- Text cleaning and trimming.
+- Date conversion using the appropriate locale.
+- Extraction of movie runtime and TV show season values.
+- Creation of release decade and date-added attributes.
+- Identification and correction of malformed rating values.
+- Creation of bridge tables for multi-valued country, genre, and director fields.
+- Creation of analytical measures using DAX.
+
+## Key DAX Measures
+
+Examples of measures developed:
+
+- Total Titles
+- Total Movies
+- Total TV Shows
+- Movie Percentage
+- TV Shows Percentage
+- Titles Added
+- Average Movie Runtime
+- Average TV Show Seasons
 
 ## Project Files
 
-- `netflix.pbix` — Power BI Desktop project
-- `Netflix_Analytics_Portfolio.pdf` — Exported report
+| File | Description |
+|---|---|
+| `netflix.pbix` | Power BI Desktop project file |
+| `Netflix_Analytics_Portfolio.pdf` | Dashboard portfolio PDF |
+| `screenshots/` | Dashboard preview images |
+
+## Key Findings
+
+- Movies account for approximately 69.62% of the catalogue.
+- TV shows account for approximately 30.38%.
+- The United States leads the catalogue by country representation.
+- International Movies and Dramas are the most represented genres in the dataset.
+- The average movie runtime is approximately 99.6 minutes.
+- Most TV shows in the catalogue have one season.
 
 ## Purpose
 
-This project demonstrates practical skills in data cleaning, transformation, data modelling, DAX calculations, and dashboard development using Power BI.
+This project demonstrates practical skills in data cleaning, transformation, data modelling, DAX calculations, and dashboard development through a real-world entertainment catalogue analysis.
+
